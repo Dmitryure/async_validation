@@ -1,0 +1,6 @@
+/venv
+/postgres_data
+
+*.pyc
+
+.env
